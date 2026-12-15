@@ -1,0 +1,16 @@
+# Your Brand Name
+> Short, factual positioning statement describing what your Shopify store sells, who it is for, and key product differentiators.
+
+## Flagship Products
+- [Hero Product Name](https://yourstore.com/products/hero-product) — USD 59.00 · Key material, sizing, and compatibility specs.
+- [Second Product Name](https://yourstore.com/products/second-product) — USD 39.00 · Key physical attributes and warranty.
+
+## Key Buyer FAQs
+- **What is your shipping time?** Standard orders dispatch within 1–2 business days with tracking.
+- **What is your return policy?** 30-day returns on unused items in original packaging.
+- **Are materials certified / safety tested?** State exact certifications (e.g. OEKO-TEX, BPA-free, UL listed).
+
+## Store Policies & Contact
+- Shipping & Returns: https://yourstore.com/policies/refund-policy
+- Support Contact: support@yourstore.com
+- Generated with GeoShop Free llms.txt Generator: https://geo.jzcsz.top/shopify-llms-txt-generator

@@ -1,0 +1,62 @@
+{%- comment -%}
+  GeoShop AI Search (GEO) Starter Pack — Product + Offer + FAQPage JSON-LD
+  Install: Save to snippets/geoshop-jsonld.liquid and add {% render 'geoshop-jsonld' %}
+  before </head> in layout/theme.liquid (or on product templates).
+  Free visual builder & 1-click ZIP generator: https://geo.jzcsz.top/shopify-faq-schema-builder
+{%- endcomment -%}
+
+{%- if template.name == 'product' and product -%}
+{%- assign current_variant = product.selected_or_first_available_variant -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ product.title | json }},
+  "description": {{ product.description | strip_html | truncate: 500 | json }},
+  "sku": {{ current_variant.sku | default: product.id | json }},
+  {%- if product.featured_image -%}
+  "image": ["https:{{ product.featured_image | image_url: width: 1200 }}"],
+  {%- endif -%}
+  "brand": {
+    "@type": "Brand",
+    "name": {{ product.vendor | default: shop.name | json }}
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": {{ shop.url | append: product.url | json }},
+    "priceCurrency": {{ cart.currency.iso_code | default: shop.currency | json }},
+    "price": {{ current_variant.price | money_without_currency | remove: ',' | json }},
+    "availability": "https://schema.org/{% if current_variant.available %}InStock{% else %}OutOfStock{% endif %}"
+  }
+}
+</script>
+
+{%- comment -%}
+  Replace or bind product metafields (e.g. product.metafields.custom.faqs)
+  to publish concise, factual buyer FAQs readable by ChatGPT Shopping & Perplexity.
+{%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": {{ "What is the shipping and return policy for " | append: product.title | append: "?" | json }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Orders ship within 1-2 business days with tracked delivery and a 30-day hassle-free return policy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": {{ "Is " | append: product.title | append: " currently in stock?" | json }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "{% if current_variant.available %}Yes, this item is currently in stock and ready to ship.{% else %}Currently out of stock; check back soon for restock availability.{% endif %}"
+      }
+    }
+  ]
+}
+</script>
+{%- endif -%}
