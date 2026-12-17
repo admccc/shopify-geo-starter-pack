@@ -18,6 +18,7 @@ Drop-in Shopify Liquid templates, `/llms.txt` manifest, `robots.txt.liquid` AI-c
 | [`llms.txt`](./llms.txt) | Clean markdown catalog manifest for LLM retrieval agents. |
 | [`INSTALL-SHOPIFY.md`](./INSTALL-SHOPIFY.md) | 3-step installation checklist for Shopify themes. |
 | [`scripts/audit_store.py`](./scripts/audit_store.py) | Zero-dependency Python CLI to score any live storefront URL (`0–100`). |
+| [`BENCHMARK-2026.md`](./BENCHMARK-2026.md) | **Live 2026 Benchmark of 29 Indie Shopify DTC Brands** (avg 78.8/100; 93% miss `FAQPage` JSON-LD, 62% hide ratings in JS widgets, 17% ship zero `Product` JSON-LD). |
 
 ## Quick Audit From Your Terminal
 
