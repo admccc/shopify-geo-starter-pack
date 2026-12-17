@@ -10,9 +10,9 @@
    - Open `layout/theme.liquid` and add `{% render 'geoshop-jsonld' %}` right before `</head>`.
 
 3. **Publish `/llms.txt`**
-   - Customize `llms.txt` with your brand's flagship products and factual buyer FAQs (or generate one automatically at https://geo.jzcsz.top/shopify-llms-txt-generator).
+   - Customize `llms.txt` with your brand's flagship products and factual buyer FAQs (or generate one automatically at https://geo.berylkit.com/shopify-llms-txt-generator).
    - Serve it at `https://yourstore.com/llms.txt` via Shopify URL Redirects (pointing `/llms.txt` to a Shopify Files TXT upload) or a Cloudflare Worker/Route.
 
 4. **Verify Your Live Score (0–100)**
    - Run `python3 scripts/audit_store.py https://yourstore.com/products/your-hero-sku`
-   - Or audit visually at https://geo.jzcsz.top/app
+   - Or audit visually at https://geo.berylkit.com/app

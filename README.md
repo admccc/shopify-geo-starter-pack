@@ -2,10 +2,10 @@
 
 Drop-in Shopify Liquid templates, `/llms.txt` manifest, `robots.txt.liquid` AI-crawler rules, and a zero-dependency 12-point GEO audit CLI to make your Shopify or DTC store readable by **ChatGPT Shopping (`OAI-SearchBot` / `GPTBot`)**, **Perplexity (`PerplexityBot`)**, **Claude (`ClaudeBot`)**, and **Google Gemini**.
 
-- **Free 12-Point ChatGPT Shopping Checker:** https://geo.jzcsz.top/chatgpt-shopping-checker
-- **Free Shopify `llms.txt` Generator + 1-Click ZIP:** https://geo.jzcsz.top/shopify-llms-txt-generator
-- **Free Shopify FAQ & Product Schema Builder:** https://geo.jzcsz.top/shopify-faq-schema-builder
-- **Full GEO Workspace & VS Competitor Battlecard:** https://geo.jzcsz.top/app
+- **Free 12-Point ChatGPT Shopping Checker:** https://geo.berylkit.com/chatgpt-shopping-checker
+- **Free Shopify `llms.txt` Generator + 1-Click ZIP:** https://geo.berylkit.com/shopify-llms-txt-generator
+- **Free Shopify FAQ & Product Schema Builder:** https://geo.berylkit.com/shopify-faq-schema-builder
+- **Full GEO Workspace & VS Competitor Battlecard:** https://geo.berylkit.com/app
 
 ---
 
@@ -25,12 +25,12 @@ Drop-in Shopify Liquid templates, `/llms.txt` manifest, `robots.txt.liquid` AI-c
 python3 scripts/audit_store.py https://yourstore.com/products/hero-sku
 ```
 
-Or run a visual audit with **AI Shopping Card Preview**, **Side-by-Side Competitor Comparison**, and **White-Label Agency PDF Export** at **[geo.jzcsz.top/app](https://geo.jzcsz.top/app)** (no signup required).
+Or run a visual audit with **AI Shopping Card Preview**, **Side-by-Side Competitor Comparison**, and **White-Label Agency PDF Export** at **[geo.berylkit.com/app](https://geo.berylkit.com/app)** (no signup required).
 
 ## Related Free E-Commerce Tools
 
-- **ListingShield (Amazon, TikTok Shop & EU GPSR Compliance Checker):** https://shield.jzcsz.top
-- **CommerceSuite Hub:** https://suite.jzcsz.top
+- **ListingShield (Amazon, TikTok Shop & EU GPSR Compliance Checker):** https://shield.berylkit.com
+- **CommerceSuite Hub:** https://berylkit.com
 
 ## License
 
