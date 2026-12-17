@@ -13,4 +13,4 @@
 ## Store Policies & Contact
 - Shipping & Returns: https://yourstore.com/policies/refund-policy
 - Support Contact: support@yourstore.com
-- Generated with GeoShop Free llms.txt Generator: https://geo.jzcsz.top/shopify-llms-txt-generator
+- Generated with GeoShop Free llms.txt Generator: https://geo.berylkit.com/shopify-llms-txt-generator

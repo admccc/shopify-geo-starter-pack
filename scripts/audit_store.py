@@ -6,7 +6,7 @@ import json
 import sys
 import urllib.request
 
-API_URL = 'https://geo.jzcsz.top/api/geo-audit'
+API_URLS = ('https://geo.berylkit.com/api/geo-audit', 'https://geo.jzcsz.top/api/geo-audit')
 
 
 def main() -> int:
@@ -14,15 +14,24 @@ def main() -> int:
         print('Usage: python3 scripts/audit_store.py <https://yourstore.com/products/hero-sku>')
         return 1
     target_url = sys.argv[1].strip()
-    req = urllib.request.Request(
-        API_URL,
-        data=json.dumps({'url': target_url, 'lang': 'en'}).encode('utf-8'),
-        method='POST',
-        headers={'Content-Type': 'application/json', 'User-Agent': 'shopify-geo-starter-pack/1.0'},
-    )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        data = json.loads(resp.read().decode('utf-8'))
-
+    data = None
+    last_err = None
+    for api_url in API_URLS:
+        try:
+            req = urllib.request.Request(
+                api_url,
+                data=json.dumps({'url': target_url, 'lang': 'en'}).encode('utf-8'),
+                method='POST',
+                headers={'Content-Type': 'application/json', 'User-Agent': 'shopify-geo-starter-pack/1.1'},
+            )
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                data = json.loads(resp.read().decode('utf-8'))
+                break
+        except Exception as e:
+            last_err = e
+    if data is None:
+        print(f'Network error: {last_err}')
+        return 2
     if data.get('error'):
         print(f"Audit error for {target_url}: {data['error']}")
         return 2
